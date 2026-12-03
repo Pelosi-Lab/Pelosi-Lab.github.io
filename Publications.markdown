@@ -18,21 +18,27 @@ Check out my [Google Scholar page](https://scholar.google.com/citations?user=NBO
 
 # **In Review/In Revision**
 
-X. **Pelosi, J.A**., T.R. Curry+, M.C. Smith, and K.M. Dlugosch. Mite Genome Miniaturization: Assembly of the biological control agent Floracarus perrepae reveals dynamic genome evolution in eriophyoid mites. In revision at *Genome Biology and Evolution.* Preprint available: [https://doi.org/10.64898/2026.08.24.746826](https://doi.org/10.64898/2026.08.24.746826)
+X. **Pelosi, J.A.**, S. Fawcett, L. Amparo, A. Ebihara, L. Huiet, L.-Y. Kuo, P. Labiak, M. Lehnert, S. Lehtonen, F.-W. Li, L. Lima, J. Mendez Reneau, C. Mynssen, N. Patel, T. Ranker, L. Riibe, C. Rothfels, P. Schafran, E. Sigel, J. Suissa, M. Sundue, W. Testo, A. Vasco, E. Williams, J.G. Burleigh, and E.B. Sessa. New views on fern phylogenomics from the GoFlag targeted enrichment probe set. In review at *American Journal of Botany.* 
 
-X. Braker, B.S., **J.A. Pelosi**, O. Sert, and K.M. Dlugosch. Climate-associated genetic variation in native and introduced populations of Eustenopus villosus, a biological control agent for yellow starthistle. In revision at *Evolutionary Applications.* 
+X. Rahimi, F., **J.A. Pelosi**, J.G. Burleigh, and J. Zhou. sorAI – A suite of machine learning models to predict plant polyploidy from target capture data. In review at *Applications in Plant Sciences*. Preprint available:
+[https://doi.org/10.64898/2026.11.10.765735](https://doi.org/10.64898/2026.11.10.765735)
+ 
+X. **Pelosi, J.A.**, A.R. Pearse+, P.C. Northing^, M.L. Markley, E. Altergott, J.B. Beck, and K.M. Dlugosch. Temporal changes in genetic variation during the invasion of *Lygodium japonicum* in North America. In review at *American Journal of Botany.* Preprint available: [https://doi.org/10.64898/2026.11.05.764610](https://doi.org/10.64898/2026.11.05.764610)
 
 # **Published**
 
 ## **2026**
+25\. **Pelosi, J.A**., T.R. Curry+, M.C. Smith, and K.M. Dlugosch. Mite Genome Miniaturization: Assembly of the biological control agent *Floracarus perrepae* reveals dynamic genome evolution in eriophyoid mites. In press at *Genome Biology and Evolution.* Preprint available: [https://doi.org/10.64898/2026.08.24.746826](https://doi.org/10.64898/2026.08.24.746826)
+
+24\. Barker, B.S., **J.A. Pelosi**, O. Sert, and K.M. Dlugosch. Climate-associated genetic variation in native and introduced populations of Eustenopus villosus, a biological control agent for yellow starthistle. *Evolutionary Applications* 19(11): e70341 (19 pages).  [PDF]({{'papers/Barker et al. 2026 - Weevils.pdf' | relative_url}})
 
 23\. **Pelosi, J.A.**\*, A. Yañez\*, L.N. Veldhusien^, A.J. Dant^,  P.C. Northing^, R.G.W. Bland^, W.L. Testo, and K.M. Dlugosch. Testing fundamental hypotheses of colonization success in ferns. In press at *Annals of Botany*. Preprint available:  [https://doi.org/10.64898/2026.04.16.719039](https://doi.org/10.64898/2026.04.16.719039)
 
-22\. Dant, A.J.^, **J.A. Pelosi**, P.C. Northing^, and K.M. Dlugosch. Near chromosome-level genome assembly for the invasive annual forb Centaurea melitensis. In press at *Applications in Plant Sciences*. Preprint available: [https://doi.org/10.64898/2026.05.18.726060](https://doi.org/10.64898/2026.05.18.726060)
+22\. Dant, A.J.^, **J.A. Pelosi**, P.C. Northing^, and K.M. Dlugosch. Near chromosome-level genome assembly for the invasive annual forb *Centaurea melitensis*. In press at *Applications in Plant Sciences*. Preprint available: [https://doi.org/10.64898/2026.05.18.726060](https://doi.org/10.64898/2026.05.18.726060)
 
 21\. Pteridophyte Phylogeny Group II (Organized by J.H. Nitta, M. Hassler, H. Schneider, C. Rothfels, and E. Schuettpelz. With contributions from 155 authors including **J.A. Pelosi** \[90 of 155]). An update on the Pteridophyte Phylogeny Group classification for extant ferns and lycophytes: PPG II. In press at *Taxon*. 
 
-20\. MacGuigan, D.J., H.M. Waterman, **J.A. Pelosi**, N.J.C. Backenstose, S.L. Chang, M.L. Tan, F. Almeida-Silva, and T.J. Krabbenhoft. *Systematic Biology*. syag068 [PDF]({{ 'papers/MacGuigan et al. 2026 - SystBiol.pdf' | relative_url }})
+20\. MacGuigan, D.J., H.M. Waterman, **J.A. Pelosi**, N.J.C. Backenstose, S.L. Chang, M.L. Tan, F. Almeida-Silva, and T.J. Krabbenhoft. Microsynteny analysis clarifies the backbone phylogeny of cypriniform fishes.*Systematic Biology*. syag068 [PDF]({{ 'papers/MacGuigan et al. 2026 - SystBiol.pdf' | relative_url }})
 
 19\. **Pelosi, J.A.**, T.R. Curry+, A.R. Pearse+, M.C. Smith, and K.M. Dlugosch. Near chromosome-level genome assembly of Neomuostima conspurcatalis gives insights into the evolution of moth genome architecture and fern-insect interactions. *G3: Genes \| Genomes \| Genetics.* 16(5): jkag065 (15 pages). [PDF]({{ 'papers/Pelosi et al. 2026 - Neomusotima G3.pdf' | relative_url }})
 
@@ -81,7 +87,7 @@ X. Braker, B.S., **J.A. Pelosi**, O. Sert, and K.M. Dlugosch. Climate-associated
 3\. Krabbenhoft, T.J., D.J. MacGuigan, N.C. Backenstose, H. Watterman, T. Lan,  **J.A. Pelosi**, M. Tan, and S.R. Sandve. 2021. Chromosome-level genome assembly of Chinese sucker (Myxocyprinus asiaticus) reveals strongly conserved synteny following the Catostomid-specific whole genome duplication. *Genome Biology and Evolution* 13(9): evab190. [PDF]({{ 'papers/Krabbenhoft_etal_2021.pdf' | relative_url }})
 * Featured on the September 2021 edition of GBE. 
 
-2\. **Pelosi, J.A.** , K.M. Eaton, S. Mychajliw+, C. terHorst, and M.A. Coffroth. 2021. Thermally tolerant symbionts may explain Caribbean octocoral resilience to heat stress. *Coral Reefs* 40: 1113-1125. [PDF]({{ 'papers/Pelosi,Eaton et al. 2021.pdf' | relative_url }})
+2\. **Pelosi, J.A.\***, K.M. Eaton\*, S. Mychajliw+, C. terHorst, and M.A. Coffroth. 2021. Thermally tolerant symbionts may explain Caribbean octocoral resilience to heat stress. *Coral Reefs* 40: 1113-1125. [PDF]({{ 'papers/Pelosi,Eaton et al. 2021.pdf' | relative_url }})
 
 1\. **Pelosi, J.A.**, and E.B. Sessa. 2021. From genomes to populations: a meta-analysis and review of fern population genetics. *International Journal of Plant Sciences* 182(5): 325-343. [PDF]({{ 'papers/Pelosi+Sessa_2021.pdf' | relative_url }})
 * Featured on the June 2021 edition of IJPS.

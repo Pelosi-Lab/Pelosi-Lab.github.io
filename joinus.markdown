@@ -17,4 +17,8 @@ We are just starting to build the lab at UBC and officially open in January 2027
 	 
 * Postdoctoral Scholars:
 	* In your email, please include a statement of interest (what are your scientific interests), what project you would propose to work on in the lab, relevant research experience, your career path, and a CV. 
-	* Funding for postdocs is limited to fellowships.
+	* Funding for postdocs is limited to fellowships. These include, but are limited to: 
+		* [NSERC's Canada Postdoctoral Research Award program](https://nserc-crsng.canada.ca/en/funding-opportunity/canada-postdoctoral-research-award-program)
+		* [UBC Biodiversity Centre Postdoctoral Fellowship](https://biodiversity.ubc.ca/training-and-award-opportunities/postdoctoral-fellowship-opportunities)
+		* [UBC Killam Postdoctoral Fellowship](https://www.postdocs.ubc.ca/award/killam-postdoctoral-research-fellowship)
+		* [US NSF's Postdoctoral Research Fellowship in Biology](https://www.nsf.gov/funding/opportunities/prfb-postdoctoral-research-fellowships-biology)

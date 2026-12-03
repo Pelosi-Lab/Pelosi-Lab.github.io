@@ -2,11 +2,11 @@
 title: Research
 ---
 
-# What are the evolutionary process by which patterns of biodiversity and genome diversity are generated and maintained? #
+# What are the evolutionary processes by which patterns of biodiversity and genome diversity are generated and maintained? #
 
 <img src="/photos/research_diagram_v7.png" alt = 'research diagram' width = 400 style = "float: right; margin: 0 0 1rem 1.5rem;">
 
-Our work spans levels of diversity and time, from the evolution of major clades of plants across deep time to rapidly evolving populations of invasive species, We focus primarily on seed-free plants, especially the ferns, which are the second largest group ofv vascular plants and occupy a pivotal phylogenetic position sister to the seed plants. Ferns are a rich study system as they have important evolutionarily novel traits, such as independent gametophyte and sporophyte life stages. **The lab uses genomic frameworks and traditional botanical inquiry to answer fundamental questions about plant evolution.**
+Our work spans levels of diversity and time, from the evolution of major clades of plants across deep time to rapidly evolving populations of invasive species, We focus primarily on seed-free plants, especially the ferns, which are the second largest group of vascular plants and occupy a pivotal phylogenetic position sister to the seed plants. Ferns are a rich study system as they have important evolutionarily novel traits, such as independent gametophyte and sporophyte life stages. **The lab uses genomic frameworks and traditional botanical inquiry to answer fundamental questions about plant evolution.**
 
 <div style="clear: both;"></div>
 ## Evolutionary Genomics of the Life Cycle
@@ -15,8 +15,7 @@ All land plants alternate between diploid sporophyte and haploid gametophyte lif
 * **How can a single genome produce functionally and morphologically disparate life stages?** 
 	* What genes and molecular pathways are invovled in regulating the gametophyte and sporphyte body plans?
 	* How do patterns of gene expression, methylation, and genomic organization compare between life stages and what are the functional implications of the observed differences? 
-* **How does variation in each life phase impact population and genome
-evolution?**
+* **How does variation in each life phase impact population and genome evolution?**
 
 These are major driving questions in the lab and shapes much of our research. We have developed two systems to explore these questions: the invasive vining fern *Lygodium microphyllum* and the gametophyte-only fern *Vittaria appalachiana*.  We are excited to compare these results to an the facultative gametophyte-only fern *Hymenophyllum wrightii* in British Columbia! 
 
